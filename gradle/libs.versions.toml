@@ -1,0 +1,12 @@
+[versions]
+kotlin = "2.5.0"
+jvmTarget = "17"
+konsist = "1.0.0-beta.1"
+maven-publish = "0.37.0"
+
+[libraries]
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+konsist = { module = "com.lemonappdev:konsist", version.ref = "konsist" }
+
+[plugins]
+maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "maven-publish" }

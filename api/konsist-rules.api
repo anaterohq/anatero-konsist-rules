@@ -1,0 +1,67 @@
+public final class com/anatero/konsist/rules/AnateroRule {
+	public final fun getId ()Ljava/lang/String;
+	public final fun getRead ()Ljava/lang/String;
+	public final fun getSays ()Ljava/lang/String;
+	public final fun getWhy ()Ljava/lang/String;
+}
+
+public final class com/anatero/konsist/rules/AnateroRules {
+	public final fun check ()V
+	public final fun getRules ()Ljava/util/List;
+	public final fun violations ()Ljava/util/List;
+}
+
+public final class com/anatero/konsist/rules/AnateroRulesBroken : java/lang/AssertionError {
+	public final fun getViolations ()Ljava/util/List;
+}
+
+public final class com/anatero/konsist/rules/AnateroRulesConfig {
+	public final fun allow (Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)V
+	public final fun ban (Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+	public static synthetic fun ban$default (Lcom/anatero/konsist/rules/AnateroRulesConfig;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;ILjava/lang/Object;)V
+	public final fun fourTrees (Ljava/lang/String;)V
+	public static synthetic fun fourTrees$default (Lcom/anatero/konsist/rules/AnateroRulesConfig;Ljava/lang/String;ILjava/lang/Object;)V
+	public final fun getClients ()Ljava/util/Set;
+	public final fun getDataImports ()Ljava/util/Set;
+	public final fun getDatabaseImports ()Ljava/util/Set;
+	public final fun getStrict ()Z
+	public final fun getViewModelBase ()Ljava/lang/String;
+	public final fun ignore ([Ljava/lang/String;)V
+	public final fun layered (Ljava/lang/String;Lkotlin/jvm/functions/Function1;)V
+	public static synthetic fun layered$default (Lcom/anatero/konsist/rules/AnateroRulesConfig;Ljava/lang/String;Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)V
+	public final fun library (Ljava/lang/String;)V
+	public static synthetic fun library$default (Lcom/anatero/konsist/rules/AnateroRulesConfig;Ljava/lang/String;ILjava/lang/Object;)V
+	public final fun models (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun noCompose ([Ljava/lang/String;)V
+	public final fun off ([Ljava/lang/String;Ljava/lang/String;)V
+	public final fun onePackage (Ljava/lang/String;Ljava/lang/String;)V
+	public final fun server (Ljava/lang/String;)V
+	public final fun setClients (Ljava/util/Set;)V
+	public final fun setDataImports (Ljava/util/Set;)V
+	public final fun setDatabaseImports (Ljava/util/Set;)V
+	public final fun setStrict (Z)V
+	public final fun setViewModelBase (Ljava/lang/String;)V
+}
+
+public final class com/anatero/konsist/rules/AnateroRulesKt {
+	public static final fun anateroRules (Lkotlin/jvm/functions/Function1;)Lcom/anatero/konsist/rules/AnateroRules;
+	public static synthetic fun anateroRules$default (Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/anatero/konsist/rules/AnateroRules;
+}
+
+public final class com/anatero/konsist/rules/LayeredPackages {
+	public final fun getApps ()Ljava/lang/String;
+	public final fun getData ()Ljava/lang/String;
+	public final fun getPresentation ()Ljava/lang/String;
+	public final fun getUi ()Ljava/lang/String;
+	public final fun setApps (Ljava/lang/String;)V
+	public final fun setData (Ljava/lang/String;)V
+	public final fun setPresentation (Ljava/lang/String;)V
+	public final fun setUi (Ljava/lang/String;)V
+}
+
+public final class com/anatero/konsist/rules/RuleViolation {
+	public final fun getRule ()Lcom/anatero/konsist/rules/AnateroRule;
+	public final fun getWhat ()Ljava/lang/String;
+	public final fun getWhere ()Ljava/lang/String;
+}
+

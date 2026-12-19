@@ -1,0 +1,9 @@
+.gradle/
+build/
+.kotlin/
+.idea/
+local.properties
+*.iml
+.DS_Store
+# The bad fixture has a build package on purpose: the package-is-path rule must see it.
+!fixtures/**/build/
