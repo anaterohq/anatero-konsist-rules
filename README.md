@@ -149,7 +149,7 @@ In `library()`, no rule asks for a DI annotation, `koin-modules` is off, and the
 
 ## Release
 
-Set `version` in `version.properties`, merge, then push the tag `v<version>`: the `publish` workflow tests it and publishes it to Maven Central, signed. `./gradlew publishToMavenLocal` installs it locally.
+Set `version` in `version.properties`, merge, then push the tag `v<version>`: the `publish` workflow tests it and publishes it to https://maven.anatero.com, signed; a person starts Maven Central by hand. `./gradlew publishToMavenLocal` installs it locally.
 
 ## Contribute
 
